@@ -143,6 +143,9 @@ Germany\
 
 ## Peer-Reviewed Publications
 
+0. **A Hybrid Knowledge-Based System Using Conditionals and ASP With Interactive Modelling Environment and Application to Warehouse Planning: CASPER - Conditionals and ASP for Expert Reasoning**
+   Gabriele Kern-Isberner, Alexander Hahn, Andre Thevapalan, and <ins>Marco Wilhelm</ins>
+   _Hannover: Technische Informationsbibliothek, 2026_
 0. **c-Core Revision for Conditional Belief Bases**
    <ins>Marco Wilhelm</ins> and Gabriele Kern-Isberner.
    _Proceedings of the 49th German Conference on Artificial Intelligence (KI), 2026_
@@ -153,7 +156,7 @@ Germany\
    Christoph Beierle, Lars-Phillip Spiegel, Jonas Haldimann, <ins>Marco Wilhelm</ins>, Jesse Heyninck, and Gabriele Kern-Isberner.
    _In: The European Journal on Artificial Intelligence, 2026_
 0. **Safely Decomposing Conditional Belief Bases Into c-LEG Networks**
-   Gabriele Kern-Isberner, Alexander Hahn, Lars-Phillip Spiegel, <ins>Marco Wilhelm</ins>, Christoph Beierle.
+   Gabriele Kern-Isberner, Alexander Hahn, Lars-Phillip Spiegel, <ins>Marco Wilhelm</ins>, and Christoph Beierle.
    _Proceedings of the 23rd International Conference on Principles of Knowledge Representation and Reasoning (KR), 2026_
 0. **c-Core closure and syntax splitting for conditional belief bases**
    <ins>Marco Wilhelm</ins>, Gabriele Kern-Isberner, and Christoph Beierle.
