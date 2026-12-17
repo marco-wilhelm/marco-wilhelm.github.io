@@ -144,7 +144,7 @@ Germany\
 ## Peer-Reviewed Publications
 
 0. **A Hybrid Knowledge-Based System Using Conditionals and ASP With Interactive Modelling Environment and Application to Warehouse Planning: CASPER - Conditionals and ASP for Expert Reasoning**
-   Gabriele Kern-Isberner, Alexander Hahn, Andre Thevapalan, and <ins>Marco Wilhelm</ins>
+   Gabriele Kern-Isberner, Alexander Hahn, Andre Thevapalan, and <ins>Marco Wilhelm</ins>.
    _Hannover: Technische Informationsbibliothek, 2026_
 0. **c-Core Revision for Conditional Belief Bases**
    <ins>Marco Wilhelm</ins> and Gabriele Kern-Isberner.
